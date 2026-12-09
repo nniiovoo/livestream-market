@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "pg": "^8.23.0",
-    "viem": "^2.55.16"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.7"
